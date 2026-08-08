@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>One Question...</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ========================= -->
+    <!-- PAGE 1 -->
+    <!-- ========================= -->
+
+    <section id="page1" class="page active">
+
+        <div class="content">
+
+            <h1>Maseko❤️</h1>
+
+            <p>
+                I know it's been a while 😂
+            </p>
+
+            <p>
+                We've both changed, grown and lived a lot
+                since the last time we were really part of
+                each other's lives.
+            </p>
+
+            <p>
+                And honestly, I think it would be nice
+                to catch up properly.
+            </p>
+
+            <h2>
+                So... picnic?
+            </h2>
+
+            <button onclick="goToPage(2)">
+                Continue →
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- PAGE 2 -->
+    <!-- ========================= -->
+
+    <section id="page2" class="page">
+
+        <div class="content">
+
+            <h1>No Pressure,</h1>
+
+            <p>
+                Just food, music, good conversation
+                and a little time together.
+            </p>
+
+
+            <div class="buttons">
+
+                <button
+                    id="yesBtn"
+                    onclick="sayYes()"
+                >
+                    Yes ❤️
+                </button>
+
+
+                <button
+                    id="maybeBtn"
+                >
+                    Maybe 👀
+                </button>
+
+            </div>
+
+        <div id="yesMessage"></div>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- PAGE 3 -->
+    <!-- ========================= -->
+
+    <section id="page3" class="page">
+
+    <div class="content">
+
+        <h1>Alright...</h1>
+
+        <p>
+            Now we just need to pick a day.
+        </p>
+
+        <p class="small-text">
+            Pick whichever works for you 🌿
+        </p>
+
+
+        <div class="date-options">
+
+            <button
+                class="date-option"
+                onclick="selectDate(this, 'Saturday, 05 September 2026')"
+            >
+                <strong>Saturday</strong>
+                <span>05 September</span>
+            </button>
+
+
+            <button
+                class="date-option"
+                onclick="selectDate(this, 'Saturday, 26 September 2026')"
+            >
+                <strong>Saturday</strong>
+                <span>26 September</span>
+            </button>
+
+
+            <button
+                class="date-option"
+                onclick="selectDate(this, 'Saturday, 10 October 2026')"
+            >
+                <strong>Saturday</strong>
+                <span>10 October</span>
+            </button>
+
+
+            <button
+                class="date-option"
+                onclick="selectDate(this, 'Sunday, 08 November 2026')"
+            >
+                <strong>Sunday</strong>
+                <span>08 Novemeber</span>
+            </button>
+
+        </div>
+
+
+        <button
+            id="confirmDateBtn"
+            onclick="confirmDate()"
+            disabled
+        >
+            Confirm date →
+        </button>
+
+
+        <div id="finalMessage"></div>
+
+    </div>
+
+</section>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
